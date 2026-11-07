@@ -1,0 +1,13 @@
+{
+  "botName": "WA-FIGHTER BOT",
+  "author": "Auto-Generated",
+  "version": "1.0",
+  "settings": {
+    "autoReply": true,
+    "mentionInGroup": true,
+    "emojiList": ["🤣", "😂", "😆", "😚", "😝", "🫣", "🤭"],
+    "defaultDelay": 3,
+    "maxMessagesPerCycle": 10,
+    "enableLoop": true
+  }
+}
