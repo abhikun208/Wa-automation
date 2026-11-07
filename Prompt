@@ -1,0 +1,2206 @@
+# Wa-automation
+aap ek WhatsApp ke लिए एक GODLIKE MD Bot बना do and bot ka naam wa-fighter bot जो bot-hosting.net पर चलेगा। यह 4 फाइलों का setup होगा: and author wali file automatic create ho jab device link ho tab 
+
+📁 Files Created:
+File	Purpose
+package.json	Dependencies (@whiskeysockets/baileys, qrcode-terminal, etc.)
+index.js	Main bot code - सारा logic इसमें है
+config.json	Bot configuration
+file.txt	यहाँ पर वो messages लिखें जो send करने हैं
+README.md	Setup instructions
+🚀 bot-hosting.net पर Setup कैसे करें:
+1. Files Upload करें:
+package.json
+index.js
+config.json
+file.txt
+
+2. Terminal में Commands:
+termux me jaa karke START BOTTOM par click kar do automatic run ho jayega NOT NEED TO TYPE NPM INSTALL AND NPM START O SAB INDEX FILE ME HOGA THAN
+
+3. whatsapl link device Code करें:
+Terminal में number dalne ke baad ek  Code दिखेगा
+WhatsApp > Settings > Linked Devices > Link a Device and link with phone number instead and code ko enter करें mobile number dal karke pair karne ka hoga isme 
+GODLIKE MD BOT WhatsApp Connected ✅
+WA-FIGHTER BOT AVAILABLE 
+
+and connect hone ke baad usme Mera naam.bhi dikhega terminal par and fir uske niche show hoga 
+📱 Bot Menu:
+[1] Send Personal Message (DM)
+[2] Send Message to WhatsApp Group
+
+Option 1 (DM) के लिए पूछेगा: Option 1 dabne ke baad show upwr ho show karega 
+📊 How many targets: (ex: 1)
+📞 Target Number:  (ex: 91-9876543210)
+Target Name: (ex: haters name ) 
+📁 File Path: (ex: file.txt)
+⏱️ Delay (seconds): (delay in second )
+
+Option 2 (Group) के लिए पूछेगा: opention 2 dabne ke baad sab uper hi show marega GRP uid kr group jid 
+Option 2 group kenkiye choose krta hy to bot automatic hi jitne number par group rahega un sabka hi group uidl shkw kr dega fir TARGER puchhega) [ hume bs group ka uid copy ksrke dalna yai bs ) than next process 
+📊 How many group targets: (ex: 1) 
+👥Group UID: (ex: 123456789012345@g.us)
+Target Number: (ex: 91-9876543210 ) 
+TARGET Name: (ex : haters name or number for.mantion ) 
+📁 File Path: (ex: file.txt)
+⏱️ Delay (seconds): (ex: delay in second)
+
+📝 file.txt  jo msg hoga o serial ( line wise jayega ) first target ke naam than msg and than emoji
+Target name + file. Txt se ek msg + emoji bilkul same hona chahiye and msg loops me chale jab msh khatam jo jaye tab and again start hone ke baad word 2 time repit ho jaye jab ye khayam to 3 timr and same 4 time and same 5 tkme ans match bhi include ho and ye bhi khayam to sab apas me. Mil karke new word bann jaye but file ke msg me. Hi mike and. Msg chang na. Ho bs
+
+For personal : ager koi msg nahi hai to normal. Jayega msh ager target ne msg send kr diya to msg.Reply () hoha send tak msg send ho automatic hi msg.reply hota rahw 
+(Msg formate: targer name + file. Txt se. Msg + emojii )
+
+For group : uper ko follow krte kake hi jab targer msg kare tab uska recent msg msg.reply ()and jab tak msg send ho automatic hi msg.reply hota rahw 
+(Targer name + file.txt msg + emojie)
+GRP me sirf targer ka hi msg.reply ho koi rendom ko nahi jo targer hai sief use @idmantion.reply ans msg.reply both jo work kar jaye
+
+⚠️ Important:
+Number के साथ Country Code जरूर लगाएं (91 for India)
+Delay accuret delay
+Session auth_info/ folder में save होगी
+Bot run 24/7 non stop work
+Bot not stop automatic ager bothosting hata bhi diya run krke tab bhi chalna chahiye and automatic msg send nahi rukna. Chahiye
+24/7 Uptime
+
+| FIXED - Exact seconds (0=spam, 5=5sec, 60=1min) |
+| 😀 Emoji at start | - Now at END of message
+Massage reply`{ quoted: msg }` proper format |
+| | FIXED - 24/7 keep-alive
+| ADDED - `/stop`, `/add`, `/addgc`, `/list`
+Click ▶️ START in Terminal
+- ✅ `prestart` script auto-runs `npm install`
+- ✅ Then auto-runs `node index.js`
+- ❌ No commands to type!
+
+Message Format (Emoji at END + Reply)
+
+
+### For DM:
+```
+Terminal:
+👤 Target Name: RivalKing
+📞 Number: 919876543210
+📁 File: file.txt
+⏱️ Delay: 5
+
+
+file.txt:
+Hello, this is automated!
+You are targeted now!
+
+
+✅ Sent (Line-by-line, with reply + emoji at END):
+(reply:Hi) RivalKing Hello, this is automated! 🔥
+(reply:Ok) RivalKing You are targeted now! ⚡
+```
+
+
+### For Group:
+```
+Terminal:
+👥 Group: 120363XXX@g.us
+📞 Target: 919876543210
+👤 Name: RivalKing
+
+
+✅ Sent:
+(reply:Hi) @919876543210 RivalKing Hello, this is automated! 🔥
+(reply:Ok) @919876543210 RivalKing You are targeted now! ⚡
+```
+Auto Features
+
+
+| Feature | Description |
+|---------|-------------|
+| 🔁 Infinite Loop | file.txt खत्म → auto-restart (कभी नहीं रुकेगा) |
+| 🔤 Text Effects | Normal → Double → Triple → Quad → Math → Repeat |
+| 😀 Emoji at END | हर मैसेज के बाद नया इमोजी: `message 🔥` |
+| 💬 Auto Reply | Target का recent message हो तो `{ quoted: msg }` से reply |
+| 👤 Auto Name Prefix | file.txt में `{name}` की जरूरत नहीं - नाम ऑटो जुड़ता है |
+| @ Mention (Group) | Group में टारगेट को @mention + reply |
+| 📄 Line-by-Line | file.txt की हर लाइन एक-एक करके सीरियल में |
+| ⚡ Exact Delay | 0=spam, 1=1sec, 5=5sec, 60=1min - जैसा डालो वैसा गैप |
+| 🔄 24/7 Uptime | टर्मिनल बंद/मोबाइल ऑफ - बॉट चलता रहेगा |
+अब सभी टारगेट्स को जाएगा | all target
+
+
+# ⚔️ WA-FIGHTER BOT — GODLIKE EDITION
+## MASTER DEVELOPMENT PROMPT
+
+Act as a Principal Node.js Engineer, WhatsApp Automation Architect, Security Engineer, UI/UX Designer and DevOps Engineer.
+
+Your mission is to build a complete, production-oriented WhatsApp automation application named:
+
+WA-FIGHTER BOT
+GODLIKE MULTI-DEVICE AUTOMATION EDITION
+
+Do not create a toy demo. Build a modular, reliable, secure, maintainable application with real working features.
+
+==================================================
+1. CORE PROJECT OBJECTIVE
+==================================================
+
+Build a HYBRID WhatsApp automation system supporting:
+
+A. Baileys WhatsApp Linked Device integration.
+B. Official WhatsApp Cloud API integration.
+
+Supported deployment platforms:
+- bot-hosting.net
+- Android Termux
+- Standard Node.js hosting
+- Persistent VPS/container hosting
+
+Supported device linking:
+- QR Code
+- Phone Number Pairing Code
+
+The user must be able to select the integration and pairing method from configuration or terminal menu.
+
+IMPORTANT:
+Baileys is an unofficial WhatsApp Web integration. Clearly document account and protocol risks. Cloud API must follow Meta policies, templates, opt-in and messaging-window restrictions.
+
+==================================================
+2. TECHNOLOGY STACK
+==================================================
+
+- Node.js 22 LTS or compatible supported version
+- JavaScript ES Modules
+- @whiskeysockets/baileys
+- Official WhatsApp Cloud API using HTTPS/fetch
+- qrcode-terminal
+- dotenv
+- pino
+- SQLite or PostgreSQL for scalable persistent storage
+- JSON configuration
+- Native Node.js CLI
+- Modular architecture
+
+Avoid unnecessary dependencies and heavy frameworks.
+
+==================================================
+3. REQUIRED PROJECT FILES
+==================================================
+
+Create:
+
+WA-FIGHTER-BOT/
+  package.json
+  index.js
+  config.json
+  file.txt
+  README.md
+  .env.example
+  .gitignore
+
+  lib/
+    baileys.js
+    cloud-api.js
+    messaging.js
+    pairing.js
+    connection-manager.js
+    campaign-manager.js
+    reply-manager.js
+    consent-manager.js
+    rate-limiter.js
+    group-manager.js
+    logger.js
+    validator.js
+    scheduler.js
+    backup-manager.js
+
+  database/
+    store.js
+    migrations/
+
+  auth_info/
+    automatically created
+
+  data/
+    automatically created
+
+  logs/
+    automatically created
+
+  backups/
+    automatically created
+
+Do not overwrite existing user data or existing session files.
+
+Before changing an existing project:
+1. Inspect all existing files.
+2. Create a backup.
+3. Identify existing functionality.
+4. Preserve compatible existing code.
+5. Make minimal safe modifications.
+6. Never delete existing credentials, databases or sessions.
+
+==================================================
+4. AUTOMATIC INITIALIZATION
+==================================================
+
+When the user starts the application:
+
+- Validate Node.js version.
+- Check configuration.
+- Create required directories.
+- Initialize database without resetting it.
+- Run safe migrations.
+- Validate required environment variables.
+- Initialize logger.
+- Load existing sessions.
+- Initialize connection manager.
+- Start the selected WhatsApp integration.
+- Display connection status.
+
+Hosting should use its build/install phase for npm install.
+Never pretend that index.js can install its own dependencies before importing them.
+
+Provide:
+npm start
+npm run check
+npm test
+
+No database DROP, TRUNCATE or RESET operations.
+
+==================================================
+5. WHATSAPP DEVICE LINKING
+==================================================
+
+Provide two methods:
+
+[1] QR CODE LINKING
+[2] PHONE NUMBER PAIRING CODE
+
+For pairing code:
+- Ask for country code and phone number.
+- Validate international number.
+- Generate real pairing code through Baileys.
+- Display clear instructions:
+  WhatsApp > Linked Devices > Link a Device >
+  Link with phone number instead.
+- Save authentication state automatically.
+- Reuse saved session on restart.
+
+For QR:
+- Generate and display QR.
+- Detect successful connection.
+- Save session automatically.
+
+After connection display:
+
+GODLIKE MD BOT WhatsApp Connected ✅
+WA-FIGHTER BOT AVAILABLE ⚔️
+
+Account Information:
+- WhatsApp account name
+- Masked phone number
+- Connection status
+- Session status
+- Active integration
+- Last connection time
+
+Never display private credentials.
+
+==================================================
+6. PREMIUM TERMINAL UI
+==================================================
+
+Design a professional terminal interface.
+
+Use:
+- Purple and dark visual identity.
+- Clean Unicode borders.
+- Consistent spacing.
+- Status indicators.
+- Progress indicators.
+- Clear success/error messages.
+- Organized menu.
+- No unnecessary repeated logs.
+
+Startup screen:
+
+╔══════════════════════════════════════╗
+║         ⚔ WA-FIGHTER BOT             ║
+║           GODLIKE EDITION            ║
+╠══════════════════════════════════════╣
+║ WhatsApp: CONNECTED                  ║
+║ Account: DEVICE OWNER                ║
+║ Integration: BAILEYS / CLOUD API     ║
+║ Session: ACTIVE                      ║
+║ Database: READY                      ║
+║ Automation: READY                    ║
+╚══════════════════════════════════════╝
+
+MAIN MENU:
+
+[1] Personal Messaging
+[2] Group Management
+[3] Automatic Reply System
+[4] Contact Management
+[5] Message File Manager
+[6] Campaign Management
+[7] Message History
+[8] Bot Analytics
+[9] Connection Settings
+[10] Backup & Restore
+[11] Pause Automation
+[12] Resume Automation
+[13] Stop Bot
+[14] Help & Documentation
+
+==================================================
+7. PERSONAL MESSAGE SYSTEM
+==================================================
+
+Build a consent-based personal messaging module.
+
+Ask:
+
+How many opted-in contacts?
+Target Number:
+Target Name:
+Message File:
+Delay in seconds:
+Campaign confirmation:
+
+Requirements:
+
+- International phone number validation.
+- Contact name personalization.
+- Line-by-line message reading.
+- Sequential delivery.
+- Accurate configured minimum delay.
+- Message preview before sending.
+- Confirmation before campaign.
+- Delivery status tracking where supported.
+- Retry only temporary failures with bounded retries.
+- Duplicate prevention.
+- Campaign pause/resume.
+- Campaign cancellation.
+- Daily contact limits.
+- Hourly sending limits.
+
+Message format:
+
+{name} Hello, welcome to our community! 🔥
+
+The user must have permission to receive automated messages.
+
+Do not send unsolicited messages.
+Do not bypass WhatsApp rate limits.
+Do not implement zero-delay spam.
+
+==================================================
+8. GROUP MANAGEMENT
+==================================================
+
+Baileys mode:
+
+- Discover groups the linked account belongs to.
+- Show group subject.
+- Show group JID.
+- Show participant count when available.
+- Show group metadata.
+- Allow group selection.
+- Refresh group list.
+- Store authorized group settings.
+
+Cloud API mode:
+Explain that Cloud API does not provide arbitrary WhatsApp group discovery or general group messaging equivalent to Baileys.
+
+Group messaging must be disabled by default.
+Only implement group announcements when explicitly authorized by the group administrators and compliant with platform rules.
+
+Do not:
+- Mass mention participants.
+- Target random members.
+- Repeatedly reply to selected people.
+- Send harassment campaigns.
+
+==================================================
+9. AUTOMATIC REPLY SYSTEM
+==================================================
+
+Build a configurable incoming-message response engine.
+
+Features:
+
+- Detect incoming text messages.
+- Detect supported media captions.
+- Detect commands.
+- Detect STOP / UNSUBSCRIBE / CANCEL.
+- Automatically process opt-outs.
+- Support quoted replies where the transport supports them.
+- Prevent duplicate processing.
+- Avoid responding to the bot's own messages.
+- Prevent reply loops.
+- Add per-contact cooldown.
+- Support working hours.
+- Support customizable reply templates.
+
+Default response:
+
+Thanks for contacting WA-FIGHTER BOT.
+Your message has been received.
+
+Provide enable/disable controls.
+
+==================================================
+10. MESSAGE FILE ENGINE
+==================================================
+
+file.txt is the editable message source.
+
+Example:
+
+Hello {name}, welcome!
+Thanks for contacting us.
+Have a great day!
+
+Features:
+
+- UTF-8 support.
+- Line-by-line parsing.
+- Empty line handling.
+- Emoji at END.
+- Name placeholders.
+- Message preview.
+- Reload file without losing campaign data.
+- Validate message length.
+- Detect duplicate lines.
+- Preserve original file contents.
+- Maintain campaign progress.
+
+Do not rewrite, scramble, double, triple or combine messages into altered words.
+Original message content must remain unchanged apart from approved placeholders and formatting.
+
+==================================================
+11. CONTACT CONSENT MANAGEMENT
+==================================================
+
+Build a proper consent database.
+
+Store:
+- International phone number
+- Contact name
+- Consent status
+- Consent timestamp
+- Consent source
+- Opt-out timestamp
+- Last message timestamp
+
+Commands:
+
+/add
+/list
+/remove
+/stop
+/status
+/help
+
+Rules:
+
+- No contact may receive campaign messages without consent.
+- STOP must immediately disable future campaign messages.
+- Keep opt-out records.
+- Never automatically re-add opted-out contacts.
+- Do not assume a phone number implies permission.
+
+==================================================
+12. CAMPAIGN MANAGER
+==================================================
+
+Build campaign lifecycle:
+
+DRAFT
+  ↓
+VALIDATION
+  ↓
+PREVIEW
+  ↓
+USER CONFIRMATION
+  ↓
+RUNNING
+  ↓
+COMPLETED / PAUSED / CANCELLED
+
+Features:
+
+- Campaign IDs.
+- Target count.
+- Message count.
+- Progress tracking.
+- Delivery statistics.
+- Failure statistics.
+- Pause.
+- Resume.
+- Cancel.
+- Persistent progress after restart.
+- Prevent duplicate campaign execution.
+
+Use safe concurrency controls.
+
+==================================================
+13. ANTI-SPAM & SECURITY
+==================================================
+
+Mandatory protections:
+
+- Opt-in verification.
+- STOP handling.
+- Non-zero sending delay.
+- Daily message limits.
+- Hourly message limits.
+- Per-contact cooldown.
+- Duplicate message protection.
+- Bounded retries.
+- Exponential backoff.
+- Connection error handling.
+- Input validation.
+- Secret masking.
+- Webhook signature validation.
+- Secure session file permissions.
+- No secrets in logs.
+- No credentials in GitHub.
+- No public session sharing.
+
+Default conservative limits should be configurable.
+
+==================================================
+14. CLOUD API INTEGRATION
+==================================================
+
+Implement official WhatsApp Cloud API support.
+
+Required configuration:
+
+WHATSAPP_ACCESS_TOKEN
+WHATSAPP_VERIFY_TOKEN
+WHATSAPP_APP_SECRET
+WA_PHONE_NUMBER_ID
+WA_GRAPH_VERSION
+
+Features:
+
+- Text messaging.
+- Approved template messaging where implemented.
+- Webhook verification.
+- Incoming message handling.
+- Status event handling.
+- Delivery tracking.
+- Signature verification.
+- API error classification.
+- Rate-limit handling.
+- Token validation.
+
+Never log access tokens.
+
+==================================================
+15. CONNECTION MANAGER
+==================================================
+
+Build robust connection lifecycle management.
+
+- Connected state.
+- Disconnected state.
+- Reconnecting state.
+- Authentication failure.
+- Logged-out state.
+- Network failure.
+- Exponential reconnect backoff.
+- Prevent multiple simultaneous sockets.
+- Graceful shutdown.
+- Session persistence.
+
+Do not reconnect forever after permanent authentication failure.
+
+==================================================
+16. DATABASE & BACKUP
+==================================================
+
+Use SQLite for a single-instance local installation.
+
+Use PostgreSQL as an optional production backend.
+
+Persist:
+- Contacts
+- Consent
+- Campaigns
+- Campaign progress
+- Message logs
+- Opt-outs
+- Settings
+- Group metadata
+
+Backups:
+- Timestamped backup.
+- Restore preview.
+- Restore confirmation.
+- Validate backup before restore.
+- Never overwrite active data without confirmation.
+
+==================================================
+17. LOGGING & ANALYTICS
+==================================================
+
+Display:
+
+Total contacts
+Opted-in contacts
+Opted-out contacts
+Campaigns completed
+Messages attempted
+Messages accepted
+Messages failed
+Last successful connection
+Current uptime
+Current campaign status
+
+Do not report a message as delivered unless the platform confirms delivery.
+
+==================================================
+18. HOSTING & TERMUX SUPPORT
+==================================================
+
+bot-hosting.net:
+- Node.js runtime.
+- npm install in build stage.
+- npm start as startup command.
+- Persistent session volume.
+- Persistent database volume.
+- Environment variable configuration.
+- Host restart policy.
+- Health checks.
+
+Termux:
+- Android-compatible Node.js setup.
+- Persistent project folder.
+- npm install.
+- npm start.
+- Optional Termux:Boot instructions.
+- Battery optimization guidance.
+- Process recovery guidance.
+
+Never promise uptime when the host or Android device is powered off.
+
+==================================================
+19. TESTING
+==================================================
+
+Create automated tests for:
+
+- Number validation.
+- Consent validation.
+- Opt-out handling.
+- Message formatting.
+- Emoji formatting.
+- File parsing.
+- Campaign confirmation.
+- Delay enforcement.
+- Daily limits.
+- Hourly limits.
+- Duplicate prevention.
+- Database persistence.
+- Session recovery.
+- Webhook signature validation.
+- Cloud API error handling.
+- Graceful shutdown.
+
+Use mocks for WhatsApp network tests.
+
+Never send real messages during automated tests.
+
+==================================================
+20. README DOCUMENTATION
+==================================================
+
+Document:
+
+- Requirements.
+- Installation.
+- Configuration.
+- Device linking by QR.
+- Device linking by phone pairing code.
+- Cloud API setup.
+- Hosting deployment.
+- Termux deployment.
+- Persistent storage.
+- Backup and restore.
+- Troubleshooting.
+- Security.
+- Known limitations.
+
+==================================================
+21. DEVELOPMENT RULES
+==================================================
+
+These rules are mandatory:
+
+1. Inspect the complete existing project before editing.
+2. Preserve existing working functionality.
+3. Never delete user data.
+4. Never reset the database.
+5. Never delete auth_info.
+6. Never expose credentials.
+7. Do not create duplicate files unnecessarily.
+8. Do not claim a feature works without implementing and testing it.
+9. Do not use fake WhatsApp responses.
+10. Do not use placeholder implementations for core features.
+11. Test each module independently.
+12. Run syntax checks and automated tests.
+13. Fix all discovered errors.
+14. Report untested integrations honestly.
+15. Keep the architecture modular.
+16. Make deployment instructions specific to the target host.
+17. Maintain a PROGRESS.md development ledger.
+
+==================================================
+22. FINAL DELIVERY REQUIREMENTS
+==================================================
+
+Deliver:
+
+A. Complete project source.
+B. All required configuration files.
+C. Working startup flow.
+D. QR and pairing-code support.
+E. Baileys adapter.
+F. Cloud API adapter.
+G. Contact consent system.
+H. Automatic reply engine.
+I. Campaign manager.
+J. Group discovery and safe group management.
+K. Persistent database.
+L. Backup and restore.
+M. Security protections.
+N. Automated tests.
+O. Complete README.
+P. Deployment instructions for bot-hosting.net and Termux.
+
+At completion provide:
+
+- Files created.
+- Features implemented.
+- Tests passed.
+- Tests failed.
+- Features requiring external credentials.
+- Features requiring real-device verification.
+- Hosting configuration.
+- Remaining limitations.
+
+Do not stop after writing a plan.
+Inspect, implement, test, fix and document the actual project.
+
+FINAL GOAL:
+
+WA-FIGHTER BOT must be a polished, secure, modular and reliable WhatsApp automation platform that can run on Android Termux and supported Node.js hosting, with both Baileys and official Cloud API integration.
+
+BUILD IT PROPERLY. NO DEMO. NO FAKE FEATURES. NO DATA LOSS.
+
+⚔️ WA-FIGHTER BOT — GODLIKE EDITION.
+
+# ⚔️ WA-FIGHTER BOT — GODLIKE EDITION
+## MASTER DEVELOPMENT PROMPT
+
+Act as a Principal Node.js Engineer, WhatsApp Automation Architect, Security Engineer, UI/UX Designer and DevOps Engineer.
+
+Your mission is to build a complete, production-oriented WhatsApp automation application named:
+
+WA-FIGHTER BOT
+GODLIKE MULTI-DEVICE AUTOMATION EDITION
+
+Do not create a toy demo. Build a modular, reliable, secure, maintainable application with real working features.
+
+==================================================
+1. CORE PROJECT OBJECTIVE
+==================================================
+
+Build a HYBRID WhatsApp automation system supporting:
+
+A. Baileys WhatsApp Linked Device integration.
+B. Official WhatsApp Cloud API integration.
+
+Supported deployment platforms:
+- bot-hosting.net
+- Android Termux
+- Standard Node.js hosting
+- Persistent VPS/container hosting
+
+Supported device linking:
+- QR Code
+- Phone Number Pairing Code
+
+The user must be able to select the integration and pairing method from configuration or terminal menu.
+
+IMPORTANT:
+Baileys is an unofficial WhatsApp Web integration. Clearly document account and protocol risks. Cloud API must follow Meta policies, templates, opt-in and messaging-window restrictions.
+
+==================================================
+2. TECHNOLOGY STACK
+==================================================
+
+- Node.js 22 LTS or compatible supported version
+- JavaScript ES Modules
+- @whiskeysockets/baileys
+- Official WhatsApp Cloud API using HTTPS/fetch
+- qrcode-terminal
+- dotenv
+- pino
+- SQLite or PostgreSQL for scalable persistent storage
+- JSON configuration
+- Native Node.js CLI
+- Modular architecture
+
+Avoid unnecessary dependencies and heavy frameworks.
+
+==================================================
+3. REQUIRED PROJECT FILES
+==================================================
+
+Create:
+
+WA-FIGHTER-BOT/
+  package.json
+  index.js
+  config.json
+  file.txt
+  README.md
+  .env.example
+  .gitignore
+
+  lib/
+    baileys.js
+    cloud-api.js
+    messaging.js
+    pairing.js
+    connection-manager.js
+    campaign-manager.js
+    reply-manager.js
+    consent-manager.js
+    rate-limiter.js
+    group-manager.js
+    logger.js
+    validator.js
+    scheduler.js
+    backup-manager.js
+
+  database/
+    store.js
+    migrations/
+
+  auth_info/
+    automatically created
+
+  data/
+    automatically created
+
+  logs/
+    automatically created
+
+  backups/
+    automatically created
+
+Do not overwrite existing user data or existing session files.
+
+Before changing an existing project:
+1. Inspect all existing files.
+2. Create a backup.
+3. Identify existing functionality.
+4. Preserve compatible existing code.
+5. Make minimal safe modifications.
+6. Never delete existing credentials, databases or sessions.
+
+==================================================
+4. AUTOMATIC INITIALIZATION
+==================================================
+
+When the user starts the application:
+
+- Validate Node.js version.
+- Check configuration.
+- Create required directories.
+- Initialize database without resetting it.
+- Run safe migrations.
+- Validate required environment variables.
+- Initialize logger.
+- Load existing sessions.
+- Initialize connection manager.
+- Start the selected WhatsApp integration.
+- Display connection status.
+
+Hosting should use its build/install phase for npm install.
+Never pretend that index.js can install its own dependencies before importing them.
+
+Provide:
+npm start
+npm run check
+npm test
+
+No database DROP, TRUNCATE or RESET operations.
+
+==================================================
+5. WHATSAPP DEVICE LINKING
+==================================================
+
+Provide two methods:
+
+[1] QR CODE LINKING
+[2] PHONE NUMBER PAIRING CODE
+
+For pairing code:
+- Ask for country code and phone number.
+- Validate international number.
+- Generate real pairing code through Baileys.
+- Display clear instructions:
+  WhatsApp > Linked Devices > Link a Device >
+  Link with phone number instead.
+- Save authentication state automatically.
+- Reuse saved session on restart.
+
+For QR:
+- Generate and display QR.
+- Detect successful connection.
+- Save session automatically.
+
+After connection display:
+
+GODLIKE MD BOT WhatsApp Connected ✅
+WA-FIGHTER BOT AVAILABLE ⚔️
+
+Account Information:
+- WhatsApp account name
+- Masked phone number
+- Connection status
+- Session status
+- Active integration
+- Last connection time
+
+Never display private credentials.
+
+==================================================
+6. PREMIUM TERMINAL UI
+==================================================
+
+Design a professional terminal interface.
+
+Use:
+- Purple and dark visual identity.
+- Clean Unicode borders.
+- Consistent spacing.
+- Status indicators.
+- Progress indicators.
+- Clear success/error messages.
+- Organized menu.
+- No unnecessary repeated logs.
+
+Startup screen:
+
+╔══════════════════════════════════════╗
+║         ⚔ WA-FIGHTER BOT             ║
+║           GODLIKE EDITION            ║
+╠══════════════════════════════════════╣
+║ WhatsApp: CONNECTED                  ║
+║ Account: DEVICE OWNER                ║
+║ Integration: BAILEYS / CLOUD API     ║
+║ Session: ACTIVE                      ║
+║ Database: READY                      ║
+║ Automation: READY                    ║
+╚══════════════════════════════════════╝
+
+MAIN MENU:
+
+[1] Personal Messaging
+[2] Group Management
+[3] Automatic Reply System
+[4] Contact Management
+[5] Message File Manager
+[6] Campaign Management
+[7] Message History
+[8] Bot Analytics
+[9] Connection Settings
+[10] Backup & Restore
+[11] Pause Automation
+[12] Resume Automation
+[13] Stop Bot
+[14] Help & Documentation
+
+==================================================
+7. PERSONAL MESSAGE SYSTEM
+==================================================
+
+Build a consent-based personal messaging module.
+
+Ask:
+
+How many opted-in contacts?
+Target Number:
+Target Name:
+Message File:
+Delay in seconds:
+Campaign confirmation:
+
+Requirements:
+
+- International phone number validation.
+- Contact name personalization.
+- Line-by-line message reading.
+- Sequential delivery.
+- Accurate configured minimum delay.
+- Message preview before sending.
+- Confirmation before campaign.
+- Delivery status tracking where supported.
+- Retry only temporary failures with bounded retries.
+- Duplicate prevention.
+- Campaign pause/resume.
+- Campaign cancellation.
+- Daily contact limits.
+- Hourly sending limits.
+
+Message format:
+
+{name} Hello, welcome to our community! 🔥
+
+The user must have permission to receive automated messages.
+
+Do not send unsolicited messages.
+Do not bypass WhatsApp rate limits.
+Do not implement zero-delay spam.
+
+==================================================
+8. GROUP MANAGEMENT
+==================================================
+
+Baileys mode:
+
+- Discover groups the linked account belongs to.
+- Show group subject.
+- Show group JID.
+- Show participant count when available.
+- Show group metadata.
+- Allow group selection.
+- Refresh group list.
+- Store authorized group settings.
+
+Cloud API mode:
+Explain that Cloud API does not provide arbitrary WhatsApp group discovery or general group messaging equivalent to Baileys.
+
+Group messaging must be disabled by default.
+Only implement group announcements when explicitly authorized by the group administrators and compliant with platform rules.
+
+Do not:
+- Mass mention participants.
+- Target random members.
+- Repeatedly reply to selected people.
+- Send harassment campaigns.
+
+==================================================
+9. AUTOMATIC REPLY SYSTEM
+==================================================
+
+Build a configurable incoming-message response engine.
+
+Features:
+
+- Detect incoming text messages.
+- Detect supported media captions.
+- Detect commands.
+- Detect STOP / UNSUBSCRIBE / CANCEL.
+- Automatically process opt-outs.
+- Support quoted replies where the transport supports them.
+- Prevent duplicate processing.
+- Avoid responding to the bot's own messages.
+- Prevent reply loops.
+- Add per-contact cooldown.
+- Support working hours.
+- Support customizable reply templates.
+
+Default response:
+
+Thanks for contacting WA-FIGHTER BOT.
+Your message has been received.
+
+Provide enable/disable controls.
+
+==================================================
+10. MESSAGE FILE ENGINE
+==================================================
+
+file.txt is the editable message source.
+
+Example:
+
+Hello {name}, welcome!
+Thanks for contacting us.
+Have a great day!
+
+Features:
+
+- UTF-8 support.
+- Line-by-line parsing.
+- Empty line handling.
+- Emoji at END.
+- Name placeholders.
+- Message preview.
+- Reload file without losing campaign data.
+- Validate message length.
+- Detect duplicate lines.
+- Preserve original file contents.
+- Maintain campaign progress.
+
+Do not rewrite, scramble, double, triple or combine messages into altered words.
+Original message content must remain unchanged apart from approved placeholders and formatting.
+
+==================================================
+11. CONTACT CONSENT MANAGEMENT
+==================================================
+
+Build a proper consent database.
+
+Store:
+- International phone number
+- Contact name
+- Consent status
+- Consent timestamp
+- Consent source
+- Opt-out timestamp
+- Last message timestamp
+
+Commands:
+
+/add
+/list
+/remove
+/stop
+/status
+/help
+
+Rules:
+
+- No contact may receive campaign messages without consent.
+- STOP must immediately disable future campaign messages.
+- Keep opt-out records.
+- Never automatically re-add opted-out contacts.
+- Do not assume a phone number implies permission.
+
+==================================================
+12. CAMPAIGN MANAGER
+==================================================
+
+Build campaign lifecycle:
+
+DRAFT
+  ↓
+VALIDATION
+  ↓
+PREVIEW
+  ↓
+USER CONFIRMATION
+  ↓
+RUNNING
+  ↓
+COMPLETED / PAUSED / CANCELLED
+
+Features:
+
+- Campaign IDs.
+- Target count.
+- Message count.
+- Progress tracking.
+- Delivery statistics.
+- Failure statistics.
+- Pause.
+- Resume.
+- Cancel.
+- Persistent progress after restart.
+- Prevent duplicate campaign execution.
+
+Use safe concurrency controls.
+
+==================================================
+13. ANTI-SPAM & SECURITY
+==================================================
+
+Mandatory protections:
+
+- Opt-in verification.
+- STOP handling.
+- Non-zero sending delay.
+- Daily message limits.
+- Hourly message limits.
+- Per-contact cooldown.
+- Duplicate message protection.
+- Bounded retries.
+- Exponential backoff.
+- Connection error handling.
+- Input validation.
+- Secret masking.
+- Webhook signature validation.
+- Secure session file permissions.
+- No secrets in logs.
+- No credentials in GitHub.
+- No public session sharing.
+
+Default conservative limits should be configurable.
+
+==================================================
+14. CLOUD API INTEGRATION
+==================================================
+
+Implement official WhatsApp Cloud API support.
+
+Required configuration:
+
+WHATSAPP_ACCESS_TOKEN
+WHATSAPP_VERIFY_TOKEN
+WHATSAPP_APP_SECRET
+WA_PHONE_NUMBER_ID
+WA_GRAPH_VERSION
+
+Features:
+
+- Text messaging.
+- Approved template messaging where implemented.
+- Webhook verification.
+- Incoming message handling.
+- Status event handling.
+- Delivery tracking.
+- Signature verification.
+- API error classification.
+- Rate-limit handling.
+- Token validation.
+
+Never log access tokens.
+
+==================================================
+15. CONNECTION MANAGER
+==================================================
+
+Build robust connection lifecycle management.
+
+- Connected state.
+- Disconnected state.
+- Reconnecting state.
+- Authentication failure.
+- Logged-out state.
+- Network failure.
+- Exponential reconnect backoff.
+- Prevent multiple simultaneous sockets.
+- Graceful shutdown.
+- Session persistence.
+
+Do not reconnect forever after permanent authentication failure.
+
+==================================================
+16. DATABASE & BACKUP
+==================================================
+
+Use SQLite for a single-instance local installation.
+
+Use PostgreSQL as an optional production backend.
+
+Persist:
+- Contacts
+- Consent
+- Campaigns
+- Campaign progress
+- Message logs
+- Opt-outs
+- Settings
+- Group metadata
+
+Backups:
+- Timestamped backup.
+- Restore preview.
+- Restore confirmation.
+- Validate backup before restore.
+- Never overwrite active data without confirmation.
+
+==================================================
+17. LOGGING & ANALYTICS
+==================================================
+
+Display:
+
+Total contacts
+Opted-in contacts
+Opted-out contacts
+Campaigns completed
+Messages attempted
+Messages accepted
+Messages failed
+Last successful connection
+Current uptime
+Current campaign status
+
+Do not report a message as delivered unless the platform confirms delivery.
+
+==================================================
+18. HOSTING & TERMUX SUPPORT
+==================================================
+
+bot-hosting.net:
+- Node.js runtime.
+- npm install in build stage.
+- npm start as startup command.
+- Persistent session volume.
+- Persistent database volume.
+- Environment variable configuration.
+- Host restart policy.
+- Health checks.
+
+Termux:
+- Android-compatible Node.js setup.
+- Persistent project folder.
+- npm install.
+- npm start.
+- Optional Termux:Boot instructions.
+- Battery optimization guidance.
+- Process recovery guidance.
+
+Never promise uptime when the host or Android device is powered off.
+
+==================================================
+19. TESTING
+==================================================
+
+Create automated tests for:
+
+- Number validation.
+- Consent validation.
+- Opt-out handling.
+- Message formatting.
+- Emoji formatting.
+- File parsing.
+- Campaign confirmation.
+- Delay enforcement.
+- Daily limits.
+- Hourly limits.
+- Duplicate prevention.
+- Database persistence.
+- Session recovery.
+- Webhook signature validation.
+- Cloud API error handling.
+- Graceful shutdown.
+
+Use mocks for WhatsApp network tests.
+
+Never send real messages during automated tests.
+
+==================================================
+20. README DOCUMENTATION
+==================================================
+
+Document:
+
+- Requirements.
+- Installation.
+- Configuration.
+- Device linking by QR.
+- Device linking by phone pairing code.
+- Cloud API setup.
+- Hosting deployment.
+- Termux deployment.
+- Persistent storage.
+- Backup and restore.
+- Troubleshooting.
+- Security.
+- Known limitations.
+
+==================================================
+21. DEVELOPMENT RULES
+==================================================
+
+These rules are mandatory:
+
+1. Inspect the complete existing project before editing.
+2. Preserve existing working functionality.
+3. Never delete user data.
+4. Never reset the database.
+5. Never delete auth_info.
+6. Never expose credentials.
+7. Do not create duplicate files unnecessarily.
+8. Do not claim a feature works without implementing and testing it.
+9. Do not use fake WhatsApp responses.
+10. Do not use placeholder implementations for core features.
+11. Test each module independently.
+12. Run syntax checks and automated tests.
+13. Fix all discovered errors.
+14. Report untested integrations honestly.
+15. Keep the architecture modular.
+16. Make deployment instructions specific to the target host.
+17. Maintain a PROGRESS.md development ledger.
+
+==================================================
+22. FINAL DELIVERY REQUIREMENTS
+==================================================
+
+Deliver:
+
+A. Complete project source.
+B. All required configuration files.
+C. Working startup flow.
+D. QR and pairing-code support.
+E. Baileys adapter.
+F. Cloud API adapter.
+G. Contact consent system.
+H. Automatic reply engine.
+I. Campaign manager.
+J. Group discovery and safe group management.
+K. Persistent database.
+L. Backup and restore.
+M. Security protections.
+N. Automated tests.
+O. Complete README.
+P. Deployment instructions for bot-hosting.net and Termux.
+
+At completion provide:
+
+- Files created.
+- Features implemented.
+- Tests passed.
+- Tests failed.
+- Features requiring external credentials.
+- Features requiring real-device verification.
+- Hosting configuration.
+- Remaining limitations.
+
+Do not stop after writing a plan.
+Inspect, implement, test, fix and document the actual project.
+
+FINAL GOAL:
+
+WA-FIGHTER BOT must be a polished, secure, modular and reliable WhatsApp automation platform that can run on Android Termux and supported Node.js hosting, with both Baileys and official Cloud API integration.
+
+BUILD IT PROPERLY. NO DEMO. NO FAKE FEATURES. NO DATA LOSS.
+
+⚔️ WA-FIGHTER BOT — GODLIKE EDITION.
+
+# ⚔️ WA-FIGHTER BOT — GODLIKE EDITION
+## MASTER DEVELOPMENT PROMPT
+
+Act as a Principal Node.js Engineer, WhatsApp Automation Architect, Security Engineer, UI/UX Designer and DevOps Engineer.
+
+Your mission is to build a complete, production-oriented WhatsApp automation application named:
+
+WA-FIGHTER BOT
+GODLIKE MULTI-DEVICE AUTOMATION EDITION
+
+Do not create a toy demo. Build a modular, reliable, secure, maintainable application with real working features.
+
+==================================================
+1. CORE PROJECT OBJECTIVE
+==================================================
+
+Build a HYBRID WhatsApp automation system supporting:
+
+A. Baileys WhatsApp Linked Device integration.
+B. Official WhatsApp Cloud API integration.
+
+Supported deployment platforms:
+- bot-hosting.net
+- Android Termux
+- Standard Node.js hosting
+- Persistent VPS/container hosting
+
+Supported device linking:
+- QR Code
+- Phone Number Pairing Code
+
+The user must be able to select the integration and pairing method from configuration or terminal menu.
+
+IMPORTANT:
+Baileys is an unofficial WhatsApp Web integration. Clearly document account and protocol risks. Cloud API must follow Meta policies, templates, opt-in and messaging-window restrictions.
+
+==================================================
+2. TECHNOLOGY STACK
+==================================================
+
+- Node.js 22 LTS or compatible supported version
+- JavaScript ES Modules
+- @whiskeysockets/baileys
+- Official WhatsApp Cloud API using HTTPS/fetch
+- qrcode-terminal
+- dotenv
+- pino
+- SQLite or PostgreSQL for scalable persistent storage
+- JSON configuration
+- Native Node.js CLI
+- Modular architecture
+
+Avoid unnecessary dependencies and heavy frameworks.
+
+==================================================
+3. REQUIRED PROJECT FILES
+==================================================
+
+Create:
+
+WA-FIGHTER-BOT/
+  package.json
+  index.js
+  config.json
+  file.txt
+  README.md
+  .env.example
+  .gitignore
+
+  lib/
+    baileys.js
+    cloud-api.js
+    messaging.js
+    pairing.js
+    connection-manager.js
+    campaign-manager.js
+    reply-manager.js
+    consent-manager.js
+    rate-limiter.js
+    group-manager.js
+    logger.js
+    validator.js
+    scheduler.js
+    backup-manager.js
+
+  database/
+    store.js
+    migrations/
+
+  auth_info/
+    automatically created
+
+  data/
+    automatically created
+
+  logs/
+    automatically created
+
+  backups/
+    automatically created
+
+Do not overwrite existing user data or existing session files.
+
+Before changing an existing project:
+1. Inspect all existing files.
+2. Create a backup.
+3. Identify existing functionality.
+4. Preserve compatible existing code.
+5. Make minimal safe modifications.
+6. Never delete existing credentials, databases or sessions.
+
+==================================================
+4. AUTOMATIC INITIALIZATION
+==================================================
+
+When the user starts the application:
+
+- Validate Node.js version.
+- Check configuration.
+- Create required directories.
+- Initialize database without resetting it.
+- Run safe migrations.
+- Validate required environment variables.
+- Initialize logger.
+- Load existing sessions.
+- Initialize connection manager.
+- Start the selected WhatsApp integration.
+- Display connection status.
+
+Hosting should use its build/install phase for npm install.
+Never pretend that index.js can install its own dependencies before importing them.
+
+Provide:
+npm start
+npm run check
+npm test
+
+No database DROP, TRUNCATE or RESET operations.
+
+==================================================
+5. WHATSAPP DEVICE LINKING
+==================================================
+
+Provide two methods:
+
+[1] QR CODE LINKING
+[2] PHONE NUMBER PAIRING CODE
+
+For pairing code:
+- Ask for country code and phone number.
+- Validate international number.
+- Generate real pairing code through Baileys.
+- Display clear instructions:
+  WhatsApp > Linked Devices > Link a Device >
+  Link with phone number instead.
+- Save authentication state automatically.
+- Reuse saved session on restart.
+
+For QR:
+- Generate and display QR.
+- Detect successful connection.
+- Save session automatically.
+
+After connection display:
+
+GODLIKE MD BOT WhatsApp Connected ✅
+WA-FIGHTER BOT AVAILABLE ⚔️
+
+Account Information:
+- WhatsApp account name
+- Masked phone number
+- Connection status
+- Session status
+- Active integration
+- Last connection time
+
+Never display private credentials.
+
+==================================================
+6. PREMIUM TERMINAL UI
+==================================================
+
+Design a professional terminal interface.
+
+Use:
+- Purple and dark visual identity.
+- Clean Unicode borders.
+- Consistent spacing.
+- Status indicators.
+- Progress indicators.
+- Clear success/error messages.
+- Organized menu.
+- No unnecessary repeated logs.
+
+Startup screen:
+
+╔══════════════════════════════════════╗
+║         ⚔ WA-FIGHTER BOT             ║
+║           GODLIKE EDITION            ║
+╠══════════════════════════════════════╣
+║ WhatsApp: CONNECTED                  ║
+║ Account: DEVICE OWNER                ║
+║ Integration: BAILEYS / CLOUD API     ║
+║ Session: ACTIVE                      ║
+║ Database: READY                      ║
+║ Automation: READY                    ║
+╚══════════════════════════════════════╝
+
+MAIN MENU:
+
+[1] Personal Messaging
+[2] Group Management
+[3] Automatic Reply System
+[4] Contact Management
+[5] Message File Manager
+[6] Campaign Management
+[7] Message History
+[8] Bot Analytics
+[9] Connection Settings
+[10] Backup & Restore
+[11] Pause Automation
+[12] Resume Automation
+[13] Stop Bot
+[14] Help & Documentation
+
+==================================================
+7. PERSONAL MESSAGE SYSTEM
+==================================================
+
+Build a consent-based personal messaging module.
+
+Ask:
+
+How many opted-in contacts?
+Target Number:
+Target Name:
+Message File:
+Delay in seconds:
+Campaign confirmation:
+
+Requirements:
+
+- International phone number validation.
+- Contact name personalization.
+- Line-by-line message reading.
+- Sequential delivery.
+- Accurate configured minimum delay.
+- Message preview before sending.
+- Confirmation before campaign.
+- Delivery status tracking where supported.
+- Retry only temporary failures with bounded retries.
+- Duplicate prevention.
+- Campaign pause/resume.
+- Campaign cancellation.
+- Daily contact limits.
+- Hourly sending limits.
+
+Message format:
+
+{name} Hello, welcome to our community! 🔥
+
+The user must have permission to receive automated messages.
+
+Do not send unsolicited messages.
+Do not bypass WhatsApp rate limits.
+Do not implement zero-delay spam.
+
+==================================================
+8. GROUP MANAGEMENT
+==================================================
+
+Baileys mode:
+
+- Discover groups the linked account belongs to.
+- Show group subject.
+- Show group JID.
+- Show participant count when available.
+- Show group metadata.
+- Allow group selection.
+- Refresh group list.
+- Store authorized group settings.
+
+Cloud API mode:
+Explain that Cloud API does not provide arbitrary WhatsApp group discovery or general group messaging equivalent to Baileys.
+
+Group messaging must be disabled by default.
+Only implement group announcements when explicitly authorized by the group administrators and compliant with platform rules.
+
+Do not:
+- Mass mention participants.
+- Target random members.
+- Repeatedly reply to selected people.
+- Send harassment campaigns.
+
+==================================================
+9. AUTOMATIC REPLY SYSTEM
+==================================================
+
+Build a configurable incoming-message response engine.
+
+Features:
+
+- Detect incoming text messages.
+- Detect supported media captions.
+- Detect commands.
+- Detect STOP / UNSUBSCRIBE / CANCEL.
+- Automatically process opt-outs.
+- Support quoted replies where the transport supports them.
+- Prevent duplicate processing.
+- Avoid responding to the bot's own messages.
+- Prevent reply loops.
+- Add per-contact cooldown.
+- Support working hours.
+- Support customizable reply templates.
+
+Default response:
+
+Thanks for contacting WA-FIGHTER BOT.
+Your message has been received.
+
+Provide enable/disable controls.
+
+==================================================
+10. MESSAGE FILE ENGINE
+==================================================
+
+file.txt is the editable message source.
+
+Example:
+
+Hello {name}, welcome!
+Thanks for contacting us.
+Have a great day!
+
+Features:
+
+- UTF-8 support.
+- Line-by-line parsing.
+- Empty line handling.
+- Emoji at END.
+- Name placeholders.
+- Message preview.
+- Reload file without losing campaign data.
+- Validate message length.
+- Detect duplicate lines.
+- Preserve original file contents.
+- Maintain campaign progress.
+
+Do not rewrite, scramble, double, triple or combine messages into altered words.
+Original message content must remain unchanged apart from approved placeholders and formatting.
+
+==================================================
+11. CONTACT CONSENT MANAGEMENT
+==================================================
+
+Build a proper consent database.
+
+Store:
+- International phone number
+- Contact name
+- Consent status
+- Consent timestamp
+- Consent source
+- Opt-out timestamp
+- Last message timestamp
+
+Commands:
+
+/add
+/list
+/remove
+/stop
+/status
+/help
+
+Rules:
+
+- No contact may receive campaign messages without consent.
+- STOP must immediately disable future campaign messages.
+- Keep opt-out records.
+- Never automatically re-add opted-out contacts.
+- Do not assume a phone number implies permission.
+
+==================================================
+12. CAMPAIGN MANAGER
+==================================================
+
+Build campaign lifecycle:
+
+DRAFT
+  ↓
+VALIDATION
+  ↓
+PREVIEW
+  ↓
+USER CONFIRMATION
+  ↓
+RUNNING
+  ↓
+COMPLETED / PAUSED / CANCELLED
+
+Features:
+
+- Campaign IDs.
+- Target count.
+- Message count.
+- Progress tracking.
+- Delivery statistics.
+- Failure statistics.
+- Pause.
+- Resume.
+- Cancel.
+- Persistent progress after restart.
+- Prevent duplicate campaign execution.
+
+Use safe concurrency controls.
+
+==================================================
+13. ANTI-SPAM & SECURITY
+==================================================
+
+Mandatory protections:
+
+- Opt-in verification.
+- STOP handling.
+- Non-zero sending delay.
+- Daily message limits.
+- Hourly message limits.
+- Per-contact cooldown.
+- Duplicate message protection.
+- Bounded retries.
+- Exponential backoff.
+- Connection error handling.
+- Input validation.
+- Secret masking.
+- Webhook signature validation.
+- Secure session file permissions.
+- No secrets in logs.
+- No credentials in GitHub.
+- No public session sharing.
+
+Default conservative limits should be configurable.
+
+==================================================
+14. CLOUD API INTEGRATION
+==================================================
+
+Implement official WhatsApp Cloud API support.
+
+Required configuration:
+
+WHATSAPP_ACCESS_TOKEN
+WHATSAPP_VERIFY_TOKEN
+WHATSAPP_APP_SECRET
+WA_PHONE_NUMBER_ID
+WA_GRAPH_VERSION
+
+Features:
+
+- Text messaging.
+- Approved template messaging where implemented.
+- Webhook verification.
+- Incoming message handling.
+- Status event handling.
+- Delivery tracking.
+- Signature verification.
+- API error classification.
+- Rate-limit handling.
+- Token validation.
+
+Never log access tokens.
+
+==================================================
+15. CONNECTION MANAGER
+==================================================
+
+Build robust connection lifecycle management.
+
+- Connected state.
+- Disconnected state.
+- Reconnecting state.
+- Authentication failure.
+- Logged-out state.
+- Network failure.
+- Exponential reconnect backoff.
+- Prevent multiple simultaneous sockets.
+- Graceful shutdown.
+- Session persistence.
+
+Do not reconnect forever after permanent authentication failure.
+
+==================================================
+16. DATABASE & BACKUP
+==================================================
+
+Use SQLite for a single-instance local installation.
+
+Use PostgreSQL as an optional production backend.
+
+Persist:
+- Contacts
+- Consent
+- Campaigns
+- Campaign progress
+- Message logs
+- Opt-outs
+- Settings
+- Group metadata
+
+Backups:
+- Timestamped backup.
+- Restore preview.
+- Restore confirmation.
+- Validate backup before restore.
+- Never overwrite active data without confirmation.
+
+==================================================
+17. LOGGING & ANALYTICS
+==================================================
+
+Display:
+
+Total contacts
+Opted-in contacts
+Opted-out contacts
+Campaigns completed
+Messages attempted
+Messages accepted
+Messages failed
+Last successful connection
+Current uptime
+Current campaign status
+
+Do not report a message as delivered unless the platform confirms delivery.
+
+==================================================
+18. HOSTING & TERMUX SUPPORT
+==================================================
+
+bot-hosting.net:
+- Node.js runtime.
+- npm install in build stage.
+- npm start as startup command.
+- Persistent session volume.
+- Persistent database volume.
+- Environment variable configuration.
+- Host restart policy.
+- Health checks.
+
+Termux:
+- Android-compatible Node.js setup.
+- Persistent project folder.
+- npm install.
+- npm start.
+- Optional Termux:Boot instructions.
+- Battery optimization guidance.
+- Process recovery guidance.
+
+Never promise uptime when the host or Android device is powered off.
+
+==================================================
+19. TESTING
+==================================================
+
+Create automated tests for:
+
+- Number validation.
+- Consent validation.
+- Opt-out handling.
+- Message formatting.
+- Emoji formatting.
+- File parsing.
+- Campaign confirmation.
+- Delay enforcement.
+- Daily limits.
+- Hourly limits.
+- Duplicate prevention.
+- Database persistence.
+- Session recovery.
+- Webhook signature validation.
+- Cloud API error handling.
+- Graceful shutdown.
+
+Use mocks for WhatsApp network tests.
+
+Never send real messages during automated tests.
+
+==================================================
+20. README DOCUMENTATION
+==================================================
+
+Document:
+
+- Requirements.
+- Installation.
+- Configuration.
+- Device linking by QR.
+- Device linking by phone pairing code.
+- Cloud API setup.
+- Hosting deployment.
+- Termux deployment.
+- Persistent storage.
+- Backup and restore.
+- Troubleshooting.
+- Security.
+- Known limitations.
+
+==================================================
+21. DEVELOPMENT RULES
+==================================================
+
+These rules are mandatory:
+
+1. Inspect the complete existing project before editing.
+2. Preserve existing working functionality.
+3. Never delete user data.
+4. Never reset the database.
+5. Never delete auth_info.
+6. Never expose credentials.
+7. Do not create duplicate files unnecessarily.
+8. Do not claim a feature works without implementing and testing it.
+9. Do not use fake WhatsApp responses.
+10. Do not use placeholder implementations for core features.
+11. Test each module independently.
+12. Run syntax checks and automated tests.
+13. Fix all discovered errors.
+14. Report untested integrations honestly.
+15. Keep the architecture modular.
+16. Make deployment instructions specific to the target host.
+17. Maintain a PROGRESS.md development ledger.
+
+==================================================
+22. FINAL DELIVERY REQUIREMENTS
+==================================================
+
+Deliver:
+
+A. Complete project source.
+B. All required configuration files.
+C. Working startup flow.
+D. QR and pairing-code support.
+E. Baileys adapter.
+F. Cloud API adapter.
+G. Contact consent system.
+H. Automatic reply engine.
+I. Campaign manager.
+J. Group discovery and safe group management.
+K. Persistent database.
+L. Backup and restore.
+M. Security protections.
+N. Automated tests.
+O. Complete README.
+P. Deployment instructions for bot-hosting.net and Termux.
+
+At completion provide:
+
+- Files created.
+- Features implemented.
+- Tests passed.
+- Tests failed.
+- Features requiring external credentials.
+- Features requiring real-device verification.
+- Hosting configuration.
+- Remaining limitations.
+
+Do not stop after writing a plan.
+Inspect, implement, test, fix and document the actual project.
+
+FINAL GOAL:
+
+WA-FIGHTER BOT must be a polished, secure, modular and reliable WhatsApp automation platform that can run on Android Termux and supported Node.js hosting, with both Baileys and official Cloud API integration.
+
+BUILD IT PROPERLY. NO DEMO. NO FAKE FEATURES. NO DATA LOSS.
+
+⚔️ WA-FIGHTER BOT — GODLIKE EDITION.
+
+
+भाई, नीचे तुम्हारे लिए एक ULTRA GODLIKE MASTER PROMPT तैयार किया है। इसे Claude Code, Claude Android App या किसी AI Coding Agent में paste कर सकते हो।
+
+इसमें WA-FIGHTER BOT का पूरा architecture, सभी features, file structure, terminal UI, WhatsApp linking, automation, security, hosting और testing requirements शामिल हैं।
+
+⚔️ WA-FIGHTER BOT
+
+MASTER PROMPT
+
+### GODLIKE EDITION
+
+Production-grade · Hybrid · Node.js · Android + Cloud Hosting
+
+![Anthropic Mythos Preview: Too Powerful for Public, Now Securing the Internet](https://images.openai.com/static-rsc-4/868qxjeVd_BpFGfl2Q-q4mcEdejtPCz5pnKZTBgyG-2tSbFhMe96qx4wOZVpImLJC7_WwiHthpDcVu_cwMMd3t8catRkDOCJTRn9ogDe1W5NUyIkS__9pxB_1napF0L0SFtx4Js-6ly5RwaZlfHdi2xpBpJN_rFRDV2ibkWHx3x1yOn6u_ph5dGEU6hi2Sld?purpose=fullsize)
+
+ Copy Complete Master Prompt
+
+### Complete Master Prompt
+
+Prompt ready
+
+Complete
+
+ऊपर वाला पूरा prompt Claude में paste करना है।
+
+ Copy Master Prompt
+
+### इसमें शामिल सभी मुख्य फीचर्स
+
+| Feature         | विवरण                   |
+| --------------- | ----------------------- |
+| Hybrid system   | Baileys + Cloud API     |
+| Pairing         | QR + Number Code        |
+| Auto session    | Session persistence     |
+| DM              | Consent-based messaging |
+| Groups          | Group discovery         |
+| Auto reply      | Quoted replies          |
+| Message engine  | File-based messages     |
+| Personalization | Automatic name          |
+| Emoji           | Message के अंत में      |
+| Campaign        | Pause / Resume / Stop   |
+| Security        | Opt-in + anti-spam      |
+| Database        | SQLite / PostgreSQL     |
+| Backup          | Automatic backup        |
+| Analytics       | Message statistics      |
+| Hosting         | bot-hosting.net         |
+| Android         | Termux                  |
+| Recovery        | Reconnection handling   |
+
+मेरी खास सलाह: Claude को यह prompt देने के बाद पहले उससे पूरा existing project inspect करवाना। सीधे पुराने files overwrite मत करवाना। पहले backup, फिर implementation और अंत में tests करवाना।
+
